@@ -1,0 +1,21 @@
+{
+  "technical": [
+    "Explain OOP concepts in Java",
+    "What is multithreading?",
+    "What is SQL JOIN?",
+    "Explain time complexity",
+    "What is polymorphism?",
+    "Difference between Array and Linked List"
+  ],
+  "hr": [
+    "Tell me about yourself",
+    "Why should we hire you?",
+    "What are your strengths?",
+    "Where do you see yourself in 5 years?"
+  ],
+  "coding": [
+    "Write a program to reverse a string",
+    "Find duplicate elements in array",
+    "Check palindrome string"
+  ]
+}
